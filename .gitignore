@@ -1,0 +1,3 @@
+detector.exe
+*.exe
+__pycache__/
